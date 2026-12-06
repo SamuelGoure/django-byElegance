@@ -1,8 +1,10 @@
-
+Django>=5.2,<6
 djangorestframework
-
 django-filter
-
 drf-spectacular
-
 djangorestframework-simplejwt
+
+# Tests
+pytest
+pytest-django
+model_bakery
